@@ -1,0 +1,12 @@
+# Shared Lean core for isospectral hyperbolic surfaces.
+name = "isospectral_core"
+version = "0.1.0"
+defaultTargets = ["IsospectralCore"]
+
+[[require]]
+name = "TauCeti"
+git = "https://github.com/TauCetiProject/TauCeti"
+rev = "c1b405a572ca8a5533de0e2396d51c61330b9871"
+
+[[lean_lib]]
+name = "IsospectralCore"
