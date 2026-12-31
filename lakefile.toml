@@ -6,7 +6,7 @@ defaultTargets = ["IsospectralCore"]
 [[require]]
 name = "TauCeti"
 git = "https://github.com/TauCetiProject/TauCeti"
-rev = "c1b405a572ca8a5533de0e2396d51c61330b9871"
+rev = "79495949403d3364e5683261eab326029b24eeea"
 
 [[lean_lib]]
 name = "IsospectralCore"
